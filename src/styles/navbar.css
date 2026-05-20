@@ -61,3 +61,29 @@
 .btn-main:hover {
   background-color: #e03e20;
 }
+
+.navbar-toggler {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+@media (max-width: 991px) {
+
+  .navbar-collapse {
+    padding-top: 20px;
+  }
+
+  .navbar-nav {
+    gap: 14px !important;
+    margin-bottom: 20px;
+  }
+
+  .nav-link {
+    padding: 10px 0 !important;
+  }
+
+  .btn-main {
+    width: 100%;
+  }
+
+}

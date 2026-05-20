@@ -2,21 +2,23 @@ import "../styles/footer.css";
 
 export default function Footer() {
   return (
-    <footer id="contact" className="footer py-5">
+    <footer id="contact" className="footer">
       <div className="container">
-        <div className="row g-4">
-          {/* Brand Column */}
-          <div className="col-lg-3 col-md-6">
-            <h3 className="footer-logo">AAVORide</h3>
-            <p className="footer-tagline mt-2">
+        <div className="row footer-top">
+          {/* LEFT */}
+          <div className="col-lg-4">
+            <h2 className="footer-logo">AAVORide</h2>
+
+            <p className="footer-text">
               Redefining outstation travel across India with safety, luxury, and
               transparency at its core.
             </p>
-            <div className="footer-socials mt-3 d-flex gap-3">
-              <a href="#" className="social-icon" aria-label="Share">
+
+            <div className="footer-socials">
+              <a href="#" className="social-icon">
                 <svg
-                  width="16"
-                  height="16"
+                  width="15"
+                  height="15"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -29,10 +31,11 @@ export default function Footer() {
                   <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
                 </svg>
               </a>
-              <a href="#" className="social-icon" aria-label="Location">
+
+              <a href="#" className="social-icon">
                 <svg
-                  width="16"
-                  height="16"
+                  width="15"
+                  height="15"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -42,10 +45,11 @@ export default function Footer() {
                   <circle cx="12" cy="10" r="3" />
                 </svg>
               </a>
-              <a href="#" className="social-icon" aria-label="YouTube">
+
+              <a href="#" className="social-icon">
                 <svg
-                  width="16"
-                  height="16"
+                  width="15"
+                  height="15"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -58,60 +62,77 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Company Links */}
-          <div className="col-lg-2 col-md-3 col-6">
-            <h6 className="footer-col-heading">Company</h6>
-            <ul className="footer-links mt-3">
+          {/* COMPANY */}
+          <div className="col-lg-2 col-md-4 col-6">
+            <h5 className="footer-heading">Company</h5>
+
+            <ul className="footer-links">
               <li>
-                <a href="#">Partner with Us</a>
+                <a href="#">
+                  Partner <br /> with Us
+                </a>
               </li>
+
               <li>
                 <a href="#">Careers</a>
               </li>
+
               <li>
                 <a href="#">Press Kit</a>
               </li>
+
               <li>
-                <a href="#">Luxury Fleet</a>
+                <a href="#">
+                  Luxury <br /> Fleet
+                </a>
               </li>
             </ul>
           </div>
 
-          {/* Resources Links */}
-          <div className="col-lg-2 col-md-3 col-6">
-            <h6 className="footer-col-heading">Resources</h6>
-            <ul className="footer-links mt-3">
+          {/* RESOURCES */}
+          <div className="col-lg-2 col-md-4 col-6">
+            <h5 className="footer-heading">Resources</h5>
+
+            <ul className="footer-links">
               <li>
-                <a href="#">Safety Protocol</a>
+                <a href="#">
+                  Safety <br /> Protocol
+                </a>
               </li>
+
               <li>
                 <a href="#">Help Center</a>
               </li>
+
               <li>
                 <a href="#">Travel Blog</a>
               </li>
+
               <li>
                 <a href="#">Sitemap</a>
               </li>
             </ul>
           </div>
 
-          {/* Newsletter */}
-          <div className="col-lg-4 col-md-6">
-            <h6 className="footer-col-heading">Newsletter</h6>
-            <p className="footer-newsletter-text mt-2">
+          {/* NEWSLETTER */}
+          <div className="col-lg-4 col-md-4">
+            <h5 className="footer-heading">Newsletter</h5>
+
+            <p className="newsletter-text">
               Get travel tips and exclusive luxury offers.
             </p>
-            <div className="newsletter-form mt-3 d-flex">
+
+            <div className="newsletter-box">
               <input
                 type="email"
                 placeholder="Your email"
                 className="newsletter-input"
               />
-              <button className="newsletter-btn" aria-label="Subscribe">
+
+              <button className="newsletter-btn">
                 <svg
-                  width="16"
-                  height="16"
+                  width="15"
+                  height="15"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -125,16 +146,21 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom Bar */}
-        <hr className="footer-divider mt-5" />
-        <div className="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-2">
-          <span className="footer-copyright">
+        {/* DIVIDER */}
+        <div className="footer-divider"></div>
+
+        {/* BOTTOM */}
+        <div className="footer-bottom">
+          <p className="copyright">
             © 2024 AAVORide Premium Mobility. All rights reserved. Driven by
             Excellence.
-          </span>
-          <div className="d-flex gap-3 footer-legal-links">
+          </p>
+
+          <div className="footer-policies">
             <a href="#">Privacy Policy</a>
+
             <a href="#">Terms of Service</a>
+
             <a href="#">Refund Policy</a>
           </div>
         </div>
