@@ -1,0 +1,92 @@
+.features-section {
+  background-color: #f5f5f5;
+  padding: 60px 0;
+}
+
+.features-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 12px;
+}
+
+.features-section .subtitle {
+  color: #666;
+  font-size: 1rem;
+  max-width: 480px;
+  margin: 0 auto 40px;
+}
+
+/* Comparison Cards */
+.comparison-wrapper {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.compare-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px 28px 28px;
+  flex: 1;
+  min-width: 280px;
+  max-width: 440px;
+  position: relative;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.06);
+}
+
+/* Card Label Badge */
+.card-label {
+  position: absolute;
+  top: 0;
+  right: 20px;
+  padding: 7px 18px;
+  border-radius: 0 0 12px 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.card-label.traditional {
+  background-color: #e0e0e0;
+  color: #555;
+}
+
+.card-label.aavoride {
+  background-color: #e84c2b;
+  color: #fff;
+}
+
+/* Feature Items */
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.feature-item:last-child {
+  margin-bottom: 0;
+}
+
+.feature-icon {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.feature-text h6 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 3px;
+}
+
+.feature-text p {
+  font-size: 0.83rem;
+  color: #777;
+  margin: 0;
+  line-height: 1.5;
+}

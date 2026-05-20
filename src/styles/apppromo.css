@@ -1,0 +1,153 @@
+/* ===== AppPromo Section ===== */
+.apppromo-section {
+  background-color: #ffffff;
+  padding: 72px 20px;
+}
+
+/* ---- Mobile Mockup ---- */
+.mobile-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.mobile-img {
+  width: 260px;
+  max-width: 100%;
+  display: block;
+  filter: drop-shadow(0 16px 40px rgba(0, 0, 0, 0.1));
+}
+
+/* Floating pills */
+.float-badge {
+  position: absolute;
+  background: #ffffff;
+  border-radius: 30px;
+  padding: 8px 14px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.fb-right {
+  top: 38%;
+  right: -90px;
+}
+
+.fb-left {
+  bottom: 22%;
+  left: -90px;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dot-green {
+  background: #22c55e;
+}
+.dot-blue {
+  background: #3b82f6;
+}
+
+/* ---- Text Column ---- */
+.apppromo-heading {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111;
+  line-height: 1.28;
+}
+
+.apppromo-subtext {
+  font-size: 0.88rem;
+  color: #555;
+  line-height: 1.7;
+  max-width: 430px;
+}
+
+/* ---- Feature Row ---- */
+.apppromo-feats {
+  display: flex;
+  gap: 36px;
+  flex-wrap: wrap;
+}
+
+.ap-feat {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.ap-feat-icon {
+  font-size: 1.15rem;
+  color: #e04e3f;
+  margin-top: 1px;
+  flex-shrink: 0;
+}
+
+.ap-feat-title {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #111;
+  margin: 0 0 2px;
+}
+
+.ap-feat-desc {
+  font-size: 0.76rem;
+  color: #888;
+  margin: 0;
+}
+
+/* ---- Store Buttons ---- */
+.store-btns {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.store-link {
+  display: inline-block;
+  border-radius: 10px;
+  overflow: hidden;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.store-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+}
+
+.store-badge {
+  height: 46px;
+  width: auto;
+  display: block;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 991px) {
+  .fb-right {
+    right: -10px;
+  }
+  .fb-left {
+    left: -10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .apppromo-heading {
+    font-size: 1.5rem;
+  }
+  .float-badge {
+    display: none;
+  }
+}

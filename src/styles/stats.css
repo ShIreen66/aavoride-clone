@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800&display=swap");
+
+.stats-section {
+  background: linear-gradient(180deg, #f0f4fa 0%, #fdf1ec 50%, #f0f4fa 100%);
+  padding: 60px 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.stat-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px 28px 24px;
+  text-align: left;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  border: none;
+}
+
+.stat-number {
+  font-size: 38px;
+  font-weight: 800;
+  color: #e8381a;
+  margin-bottom: 6px;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 13px;
+  font-weight: 400;
+  color: #666;
+  margin: 0;
+}

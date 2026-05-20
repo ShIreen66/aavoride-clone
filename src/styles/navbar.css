@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  font-family: 'Poppins', sans-serif;
+}
+
+.logo {
+  color: #ff4d2d;
+  font-weight: 700;
+  font-size: 26px;
+  text-decoration: none;
+}
+
+.navbar {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.nav-link {
+  color: #222 !important;
+  font-size: 15px;
+  font-weight: 400;
+  padding: 0 16px !important;
+  position: relative;
+}
+
+/* Active state — red text + underline (matches image) */
+.nav-link.active {
+  color: #ff4d2d !important;
+  font-weight: 600;
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 16px;
+  right: 16px;
+  height: 2px;
+  background-color: #ff4d2d;
+  border-radius: 2px;
+}
+
+.nav-link:hover {
+  color: #ff4d2d !important;
+}
+
+/* CTA Button */
+.btn-main {
+  background-color: #ff4d2d;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s ease;
+}
+
+.btn-main:hover {
+  background-color: #e03e20;
+}

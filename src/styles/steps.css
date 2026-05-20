@@ -1,0 +1,94 @@
+/* ===== Steps Section ===== */
+.steps-section {
+  background-color: #fafafa;
+  padding: 60px 20px;
+}
+
+.steps-heading {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 40px;
+}
+
+/* ---- Icon Row with connector line ---- */
+.steps-icons-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.step-icon-wrapper {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  justify-content: center;
+  position: relative;
+}
+
+/* Horizontal line between icons */
+.connector-line {
+  flex: 1;
+  height: 2px;
+  background-color: #e04e3f;
+  position: absolute;
+  left: 0;
+  right: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 0;
+}
+
+/* Circle icon container */
+.step-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: #fff;
+  border: 1.5px solid #e8e8e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.step-icon {
+  font-size: 1.4rem;
+}
+
+/* Small red badge number on top-right of circle */
+.step-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: #e04e3f;
+  color: #fff;
+  font-size: 0.6rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---- Text below icons ---- */
+.step-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #1a1a1a;
+  margin-bottom: 6px;
+}
+
+.step-desc {
+  font-size: 0.82rem;
+  color: #6b6b6b;
+  line-height: 1.5;
+  margin: 0 auto;
+  max-width: 180px;
+}

@@ -1,0 +1,380 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* ============ HERO SECTION ============ */
+.hero-section {
+  min-height: 100vh;
+  background-color: #fde8de;
+  background-image: url('/car.png');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 60px 5%;
+  gap: 40px;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ============ LEFT SIDE ============ */
+.hero-left {
+  flex: 1;
+  position: relative;
+  padding-bottom: 0;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,0.65);
+  border: 1px solid rgba(0,0,0,0.08);
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 24px;
+  backdrop-filter: blur(4px);
+}
+
+.hero-title {
+  font-size: clamp(34px, 4.2vw, 56px);
+  font-weight: 800;
+  line-height: 1.15;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.orange { color: #ff4d2d; }
+
+.hero-sub {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.75;
+  max-width: 500px;
+}
+
+/* Buttons */
+.btn-main-hero {
+  background: #ff4d2d;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  transition: background 0.2s;
+}
+.btn-main-hero:hover { background: #e03e20; }
+
+.btn-outline-hero {
+  background: white;
+  color: #111;
+  border: 2px solid #ddd;
+  padding: 14px 30px;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.2s;
+}
+.btn-outline-hero:hover { border-color: #ff4d2d; color: #ff4d2d; }
+
+/* Avatars & Rating */
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid white;
+  margin-left: -8px;
+  object-fit: cover;
+}
+.avatars .avatar:first-child { margin-left: 0; }
+.rating-text { font-size: 14px; color: #333; }
+
+/* Car image hidden — now used as CSS background */
+.hero-car-img {
+  display: none;
+}
+
+/* ============ RIGHT SIDE ============ */
+.hero-right {
+  flex: 0 0 430px;
+  position: relative;
+  z-index: 2;
+  align-self: flex-start;
+  margin-top: 20px;
+}
+
+/* Red car icon — top-right corner */
+.card-car-icon {
+  position: absolute;
+  top: -18px;
+  right: -14px;
+  width: 52px;
+  height: 52px;
+  background: #ff4d2d;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+  box-shadow: 0 6px 18px rgba(255,77,45,0.4);
+}
+
+.booking-card {
+  background: white;
+  border-radius: 22px;
+  padding: 28px 24px 24px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+}
+
+.booking-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 16px;
+}
+
+/* Trip Tabs */
+.trip-tabs {
+  display: flex;
+  border-bottom: 2px solid #eee;
+}
+
+.trip-tab {
+  flex: 1;
+  background: none;
+  border: none;
+  padding: 10px 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #888;
+  cursor: pointer;
+  position: relative;
+  font-family: 'Poppins', sans-serif;
+  transition: color 0.2s;
+}
+
+.trip-tab.active {
+  color: #ff4d2d;
+  font-weight: 600;
+}
+
+.trip-tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0; right: 0;
+  height: 2px;
+  background: #ff4d2d;
+  border-radius: 2px;
+}
+
+/* Input Groups */
+.input-group-custom {
+  position: relative;
+}
+
+.input-group-custom label {
+  position: absolute;
+  top: 10px;
+  left: 42px;
+  font-size: 11px;
+  color: #888;
+  pointer-events: none;
+  z-index: 1;
+  font-family: 'Poppins', sans-serif;
+}
+
+.input-icon-wrap {
+  display: flex;
+  align-items: center;
+  background: #f5f5f5;
+  border-radius: 12px;
+  padding: 10px 14px 6px 14px;
+  gap: 10px;
+  border: 1.5px solid transparent;
+  transition: border 0.2s;
+}
+
+.input-icon-wrap:focus-within {
+  border-color: #ff4d2d;
+  background: white;
+}
+
+.field-svg {
+  flex-shrink: 0;
+}
+
+.arrow-svg {
+  margin-left: auto;
+}
+
+.input-icon-wrap input {
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  color: #222;
+  width: 100%;
+  outline: none;
+  padding-top: 14px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ── Car Types — real images ── */
+.car-types {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: none;
+}
+.car-types::-webkit-scrollbar { display: none; }
+
+.car-type-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1.5px solid #eee;
+  cursor: pointer;
+  min-width: 68px;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.car-type-item:hover { border-color: #ff4d2d; }
+
+.car-type-item.selected {
+  border-color: #ff4d2d;
+  background: #fff4f2;
+}
+
+/* Real car image inside selector */
+.car-type-img {
+  width: 48px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.car-type-item span {
+  font-size: 10px;
+  color: #444;
+  text-align: center;
+  white-space: nowrap;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Recommended */
+.recommended-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #888;
+  letter-spacing: 0.6px;
+  margin-bottom: 8px;
+}
+
+.recommended-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+/* rec-img uses real car image */
+.rec-img {
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(135deg, #ff7a5a, #ff4d2d);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.rec-img img {
+  width: 40px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.rec-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.rec-info strong {
+  font-size: 14px;
+  color: #111;
+}
+
+.rec-info span {
+  font-size: 12px;
+  color: #888;
+}
+
+.rec-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.rec-price span { font-size: 15px; }
+.rec-price small { font-size: 11px; color: #888; }
+
+/* Search Button */
+.btn-search {
+  width: 100%;
+  background: #ff4d2d;
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  transition: background 0.2s;
+}
+.btn-search:hover { background: #e03e20; }
+
+.yellow {
+  color: #ffb400;
+  font-weight: 700;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 992px) {
+  .hero-section {
+    flex-direction: column;
+    padding: 40px 5% 60px;
+  }
+  .hero-right {
+    flex: unset;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+  .hero-car-img {
+    position: relative;
+    width: 100%;
+    bottom: unset;
+    left: unset;
+    margin-top: 20px;
+  }
+  .hero-left { padding-bottom: 0; }
+}
